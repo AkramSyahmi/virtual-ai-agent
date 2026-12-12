@@ -2,7 +2,7 @@ name: Daily log
 
 on:
   schedule:
-    - cron: "0 1 * * *" # 09:00 Malaysia time
+    - cron: "0 1,7,13,19 * * *" # 09:00, 15:00, 21:00, 03:00 Malaysia time
   workflow_dispatch:
 
 permissions:
